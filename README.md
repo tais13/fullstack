@@ -1,1 +1,1 @@
-# fullstack
+tengo que  irme a terminal, nueva terminar yirme donde sale "powershell" luegoapretar la fela hacia abajo y tocar command prompt y tocar y saldra "cmd" y si quiero correr mi proyecto tengo que primero entrar a la carpeta, dir primero para ver donde estoy y luego cd y el nombre de mi archivo y ya dentro poner node "nombre de mi proyecto.js"
